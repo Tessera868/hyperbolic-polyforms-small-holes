@@ -1,0 +1,16 @@
+PASS exact slack comparison p=8,10,...,10000 and h<k sample bounds
+h 3 components (2, 1) pieces [1, 1] loss_bound 1 allowance 2
+h 3 components (1, 1, 1) pieces [1, 1, 1] loss_bound 3 allowance 4
+h 4 components (3, 1) pieces [2, 1] loss_bound 2 allowance 2
+h 4 components (2, 2) pieces [1, 1] loss_bound 1 allowance 2
+h 4 components (2, 1, 1) pieces [1, 1, 1] loss_bound 3 allowance 4
+h 4 components (1, 1, 1, 1) pieces [1, 1, 1, 1] loss_bound 6 allowance 6
+h 5 components (4, 1) pieces [2, 1] loss_bound 2 allowance 2
+h 5 components (3, 2) pieces [1, 1] loss_bound 1 allowance 2
+h 5 components (3, 1, 1) pieces [1, 1, 1] loss_bound 3 allowance 4
+h 5 components (2, 2, 1) pieces [1, 1, 1] loss_bound 3 allowance 4
+h 5 components (2, 1, 1, 1) pieces [1, 1, 1, 1] loss_bound 6 allowance 6
+PASS 11 component partitions excluding c1 and h5 point-only
+PASS five-star abstract contact collections 2625 planar-bound surviving 2599 savings histogram [(0, 1), (1, 10), (2, 55), (3, 195), (4, 456), (5, 692), (6, 670), (7, 395), (8, 115), (9, 10)] only >=9 patterns (K5 minus edge) 10
+PASS triangle contact-face turn inequality k=6..2000
+PASS main claimed values 20,34,52

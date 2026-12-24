@@ -1,0 +1,1 @@
+Original software verify_controls.py: MIT, see LICENSE. Original prose and data: CC BY 4.0, attribution Tessera, https://creativecommons.org/licenses/by/4.0/. This was an AI-assisted research and internal review effort. Referenced prior work retains original rights; it is not bundled.
